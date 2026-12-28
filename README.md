@@ -312,3 +312,9 @@ The radar cut-outs (about 15 GB) are too large for the repository. `update` down
 - The idea of testing a radar signal under rules fixed in advance was inspired by
   [bassdav2/sar-stockpile-alpha](https://github.com/bassdav2/sar-stockpile-alpha), which studies iron
   ore stockpiles in China. No code or port outlines were taken from it.
+
+## License
+
+The code and the ship counts are released under the [MIT License](LICENSE). Data from other sources
+keeps its own terms: the copper prices from the IMF, the macro series and the Copernicus Sentinel
+radar data. See [Sources](#sources).
