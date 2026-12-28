@@ -1,0 +1,8 @@
+matplotlib
+numpy
+pandas
+pytest
+rasterio
+requests
+scipy
+shapely

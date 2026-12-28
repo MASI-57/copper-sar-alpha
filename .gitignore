@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+data/chips/
+.pytest_cache/
+data/copper_price_daily.csv
